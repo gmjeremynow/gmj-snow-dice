@@ -1,0 +1,15 @@
+{
+  "id": "gmj-snow-dice",
+  "title": "GM Jeremy's Snow Dice",
+  "description": "Snowman and snowflake dice for Dice So Nice!: a winter night sky fading from navy to icy blue, falling snow, frosted snowflakes behind white numbers, frosty edges, and a snowman on the highest face of each die. Choose \"GM Jeremy's Snow Dice\" under Dice Presets (Faces).",
+  "version": "1.0.0",
+  "authors": [{ "name": "GM Jeremy" }],
+  "url": "https://github.com/gmjeremynow/gmj-snow-dice",
+  "manifest": "https://github.com/gmjeremynow/gmj-snow-dice/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/gmj-snow-dice/releases/download/v1.0.0/gmj-snow-dice.zip",
+  "compatibility": { "minimum": "12", "verified": "14" },
+  "esmodules": ["scripts/main.js"],
+  "relationships": {
+    "requires": [{ "id": "dice-so-nice", "type": "module", "reason": "The Snow look is a Dice So Nice! dice set." }]
+  }
+}
